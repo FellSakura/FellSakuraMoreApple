@@ -12,8 +12,8 @@ public class ModZhCnLangProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
-       add(MoreAppleItems.DIAMOND_APPLE.get(), "钻石苹果");
-       add(MoreAppleItems.IRON_APPLE.get(), "铁苹果");
+        add(MoreAppleItems.DIAMOND_APPLE.get(), "钻石苹果");
+        add(MoreAppleItems.IRON_APPLE.get(), "铁苹果");
         add(MoreAppleItems.COPPER_APPLE.get(), "铜苹果");
         add(MoreAppleItems.NETHERITE_APPLE.get(), "下界合金苹果");
         add(MoreAppleItems.EMERALD_APPLE.get(), "绿宝石苹果");
