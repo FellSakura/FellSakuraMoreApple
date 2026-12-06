@@ -48,4 +48,10 @@ public class MoreAppleFoods {
             .saturationModifier(0.8f)
             .alwaysEdible()
             .build());
+
+    public static final FoodProperties AMETHYST_APPLE = (new FoodProperties.Builder()
+            .nutrition(6)
+            .saturationModifier(0.8f)
+            .alwaysEdible()
+            .build());
 }

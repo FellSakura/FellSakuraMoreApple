@@ -72,4 +72,13 @@ public class MoreAppleConsumables {
                             new MobEffectInstance(MobEffects.RESISTANCE, 2400)
                     )
             )).build();
+
+    public static final Consumable AMETHYST_APPLE = Consumables.defaultFood()
+            .onConsume(new ApplyStatusEffectsConsumeEffect(
+                    List.of(
+                            new MobEffectInstance(MobEffects.GLOWING, 2400),
+                            new MobEffectInstance(MobEffects.STRENGTH, 2400),
+                            new MobEffectInstance(MobEffects.NIGHT_VISION, 3600)
+                    )
+            )).build();
 }
