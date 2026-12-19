@@ -1,9 +1,50 @@
 pluginManagement {
     repositories {
+        clear()
+        maven { url = "https://maven.aliyun.com/repository/gradle-plugin" }
+        maven { url = "https://libraries.minecraft.net/" }
+        maven { url = "https://neoforged.forgecdn.net/releases" }
+        maven { url = "https://neoforged.forgecdn.net/mojang-meta" }
+        maven {
+            name = 'Fabric'
+            url = uri('https://maven.fabricmc.net')
+        }
         gradlePluginPortal()
+        //mavenCentral()
+/*        exclusiveContent {
+            forRepository {
+                maven {
+                    name = 'Fabric'
+                    url = uri('https://maven.fabricmc.net')
+                }
+            }
+            filter {
+                includeGroupAndSubgroups('net.fabricmc')
+            }
+        }*/
     }
 }
 
 plugins {
-    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+    id 'net.neoforged.moddev.repositories' version '2.0.148'
+}
+
+// This should match the folder name of the project, or else IDEA may complain (see https://youtrack.jetbrains.com/issue/IDEA-317606)
+rootProject.name = 'FellSakuraApple'
+//includeBuild('build-logic')
+//include('common')
+include('fabric')
+include('neoforge')
+
+// 在 settings.gradle 文件末尾添加
+gradle.settingsEvaluated { settings ->
+    settings.dependencyResolutionManagement.repositories.all { repo ->
+        if (repo instanceof MavenArtifactRepository) {
+            def url = repo.url.toString()
+            if (url.contains('maven.neoforged.net')) {
+                // 将 maven.neoforged.net 替换为备用 CDN
+                repo.url = uri(url.replace('maven.neoforged.net', 'neoforged.forgecdn.net'))
+            }
+        }
+    }
 }

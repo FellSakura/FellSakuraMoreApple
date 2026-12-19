@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        mavenLocal()
+        gradlePluginPortal()
+        maven { url = "https://libraries.minecraft.net/" }
+        maven { url = "https://neoforged.forgecdn.net/releases" }
+        maven { url = "https://neoforged.forgecdn.net/mojang-meta" }
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
