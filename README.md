@@ -7,9 +7,9 @@ mod adds several apple variants, such as diamond apples; eating a diamond apple 
 apple.  
 Of course, this mod also restores the recipe for enchanting golden apples.
 
-# Future Plans
+# About Fabric
 
-Add more varieties of apples and charming apples.
+The mod for Fabric is still in development.
 
 # LICENSE
 
