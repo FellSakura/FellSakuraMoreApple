@@ -38,11 +38,6 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
-fabric/.gradle
-fabric/build
-neoforge/build
-neoforge/src/generated/resources/.cache
-
 
 buff
 /test.md
