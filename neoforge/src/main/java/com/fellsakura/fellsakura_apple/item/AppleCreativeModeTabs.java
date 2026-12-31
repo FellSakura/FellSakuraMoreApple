@@ -25,6 +25,7 @@ public class AppleCreativeModeTabs {
                             output.accept(AppleItems.GLASS_APPLE.get());
                             output.accept(AppleItems.SLIME_APPLE.get());
                             output.accept(AppleItems.MAGMA_APPLE.get());
+                            output.accept(AppleItems.AMETHYST_APPLE.get());
     }).build());
 
     public static void register(IEventBus eventBus) {

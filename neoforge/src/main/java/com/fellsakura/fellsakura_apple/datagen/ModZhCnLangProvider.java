@@ -20,6 +20,7 @@ public class ModZhCnLangProvider extends LanguageProvider {
         add(AppleItems.GLASS_APPLE.get(), "玻璃苹果");
         add(AppleItems.SLIME_APPLE.get(), "黏液苹果");
         add(AppleItems.MAGMA_APPLE.get(), "熔岩苹果");
+        add(AppleItems.AMETHYST_APPLE.get(), "紫水晶苹果");
 
         add("itemGroup.fellsakura_apple", "FellSakura的苹果");
     }

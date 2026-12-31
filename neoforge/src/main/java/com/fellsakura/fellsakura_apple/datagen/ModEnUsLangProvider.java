@@ -20,6 +20,7 @@ public class ModEnUsLangProvider extends LanguageProvider {
         add(AppleItems.GLASS_APPLE.get(), "Glass Apple");
         add(AppleItems.SLIME_APPLE.get(), "Slime Apple");
         add(AppleItems.MAGMA_APPLE.get(), "Magma Apple");
+        add(AppleItems.AMETHYST_APPLE.get(), "Amethyst Apple");
 
         add("itemGroup.fellsakura_apple", "FellSakura's apple");
     }

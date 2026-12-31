@@ -114,7 +114,7 @@ public class ModRecipesProvider extends RecipeProvider {
                 .unlockedBy("has_apple", has(Items.APPLE))
                 .save(output);
 
-        shaped(RecipeCategory.FOOD, MoreAppleItems.AMETHYST_APPLE.get(), 1)
+        shaped(RecipeCategory.FOOD, AppleItems.AMETHYST_APPLE.get(), 1)
                 .define('T',Items.AMETHYST_SHARD)
                 .define('A' , Items.APPLE)
                 .pattern("TTT")
