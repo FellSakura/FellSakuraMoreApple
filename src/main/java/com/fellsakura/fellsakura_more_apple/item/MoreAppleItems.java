@@ -31,6 +31,9 @@ public class MoreAppleItems {
     public static final DeferredItem<Item> MAGMA_APPLE = ITEMS.registerSimpleItem("magma_apple"
            , () -> new Item.Properties().food(MoreAppleFoods.MAGMA_APPLE, MoreAppleConsumables.MAGMA_APPLE));
 
+    public static final DeferredItem<Item> AMETHYST_APPLE = ITEMS.registerSimpleItem("amethyst_apple",
+            () -> new Item.Properties().food(MoreAppleFoods.AMETHYST_APPLE, MoreAppleConsumables.AMETHYST_APPLE));
+
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus); // Register the items
     }
