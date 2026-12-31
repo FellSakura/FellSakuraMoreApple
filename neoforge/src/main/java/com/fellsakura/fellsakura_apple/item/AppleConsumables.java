@@ -12,10 +12,10 @@ public class AppleConsumables {
     public static final Consumable DIAMOND_APPLE = Consumables.defaultFood()
             .onConsume(new ApplyStatusEffectsConsumeEffect(
                     List.of(
-                            new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 1200),
+                            new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 2400),
                             new MobEffectInstance(MobEffects.REGENERATION, 200, 2),
                             new MobEffectInstance(MobEffects.ABSORPTION, 4800, 1),
-                            new MobEffectInstance(MobEffects.RESISTANCE, 1200, 0)
+                            new MobEffectInstance(MobEffects.RESISTANCE, 2400, 0)
                     )
             )).build();
     public static final Consumable EMERALD_APPLE = Consumables.defaultFood()
