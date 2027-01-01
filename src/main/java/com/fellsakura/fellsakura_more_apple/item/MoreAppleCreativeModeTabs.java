@@ -25,7 +25,8 @@ public class MoreAppleCreativeModeTabs {
                             output.accept(MoreAppleItems.GLASS_APPLE.get());
                             output.accept(MoreAppleItems.SLIME_APPLE.get());
                             output.accept(MoreAppleItems.MAGMA_APPLE.get());
-    }).build());
+                            output.accept(MoreAppleItems.AMETHYST_APPLE.get());
+                    }).build());
 
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

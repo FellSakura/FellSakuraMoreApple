@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:apple",
+    "T": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "TTT",
+    "TAT",
+    "TTT"
+  ],
+  "result": {
+    "id": "fellsakura_more_apple:amethyst_apple"
+  }
+}
