@@ -113,6 +113,16 @@ public class ModRecipesProvider extends RecipeProvider {
                 .unlockedBy("has_magma_cream", has(Items.MAGMA_CREAM))
                 .unlockedBy("has_apple", has(Items.APPLE))
                 .save(output);
+
+        shaped(RecipeCategory.FOOD, MoreAppleItems.AMETHYST_APPLE.get(), 1)
+                .define('T',Items.AMETHYST_SHARD)
+                .define('A' , Items.APPLE)
+                .pattern("TTT")
+                .pattern("TAT")
+                .pattern("TTT")
+                .unlockedBy("has_amethyst_shard", has(Items.AMETHYST_SHARD))
+                .unlockedBy("has_apple", has(Items.APPLE))
+                .save(output);
     }
 
     protected void nineBlockStorageRecipes(
