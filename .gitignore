@@ -41,3 +41,11 @@ repo/
 
 buff
 /test.md
+
+## NeoForge ##
+/neoforge/src/generated/resources/.cache
+/neoforge/build
+
+## Fabric ##
+/fabric/.gradle
+/fabric/build
